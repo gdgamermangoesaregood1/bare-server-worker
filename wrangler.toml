@@ -1,0 +1,7 @@
+name = "uv-bare-backend"
+main = "dist/sw.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "BARE"
+id = "28439080cfd241a6af8469f958e63fa1"
